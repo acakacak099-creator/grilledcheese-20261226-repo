@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "One-Line Recipe for the Perfect Grilled Cheese Sandwich": a program that writes one sentence of 200 characters or fewer to /output/entry.txt — bread, cheese blend, fat on the crust, low and slow heat with timing, and one memorable trick.
